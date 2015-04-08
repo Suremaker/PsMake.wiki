@@ -93,3 +93,5 @@ It supports also all parameters that are supported by psmake.ps1.
 ```.\psmake.ps1 -GetVersion [-AnsiConsole] [<CommonParameters>]```
 
 This command returns a PsMake version string.
+
+*Continue reading: [02 Makefile.ps1](./02-Makefile.ps1)*

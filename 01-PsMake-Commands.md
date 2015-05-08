@@ -40,7 +40,7 @@ This is a main command of PsMake. The simplest syntax to call it is `.\psmake.ps
 
 The **-AdditionalParams** parameter allows to specify additional parameters that would be available for steps via `$Context` variable. Run `Get-Help .\psmake.ps1 -Parameter AdditionalParams` for details.
 
-*Please see **Scaffolding** section to read about `make.ps1` wrapper script for `psmake.ps1`*
+*Please see __Scaffolding__ section to read about `make.ps1` wrapper script for `psmake.ps1`*
 
 #### Listing available modules
 ```.\psmake.ps1 -ListAvailableModules [-ShowIdOnly] [-MakeDirectory <String>] [-NuGetSource <String>] [-NuGetExe <String>] [-NuGetConfig <String>] [-AnsiConsole] [<CommonParameters>]```
